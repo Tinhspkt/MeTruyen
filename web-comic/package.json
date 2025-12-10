@@ -1,0 +1,15 @@
+{
+  "name": "web-comic",
+  "version": "1.0.0",
+  "main": "web-comics-fullstack-server.js",
+  "scripts": {
+    "start": "node web-comics-fullstack-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "bcrypt": "^5.1.0",
+    "sqlite3": "^5.1.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  }
+}
